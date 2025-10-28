@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Result | Cumilla Polytechnic Institute</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Animation for smooth appearance */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fadeIn {
+      animation: fadeIn 0.6s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+  <!-- 🔹 Header -->
+  <header class="bg-white shadow-md sticky top-0 z-10">
+    <nav id="semester-nav" class="flex flex-wrap justify-center gap-3 md:gap-6 py-3 font-semibold text-gray-700">
+      <button class="semester-btn active text-green-600 border-b-2 border-green-600 hover:text-green-700 transition-all duration-200">1st Semester</button>
+      <button class="semester-btn hover:text-green-700 transition-all duration-200">2nd Semester</button>
+      <button class="semester-btn hover:text-green-700 transition-all duration-200">3rd Semester</button>
+      <button class="semester-btn hover:text-green-700 transition-all duration-200">4th Semester</button>
+      <button class="semester-btn hover:text-green-700 transition-all duration-200">5th Semester</button>
+      <button class="semester-btn hover:text-green-700 transition-all duration-200">6th Semester</button>
+      <button class="semester-btn hover:text-green-700 transition-all duration-200">7th Semester</button>
+    </nav>
+  </header>
+
+  <!-- 🔹 All Results -->
+  <main class="w-[90%] mx-auto py-8 space-y-10">
+
+    <!-- 1st Semester -->
+    <section class="animate-fadeIn">
+      <h2 class="text-lg font-bold mb-2">1st Semester (2024-2025) — Total Students: 826</h2>
+      <div class="flex gap-4 flex-wrap">
+        <div class="flex-1 min-w-[200px] bg-green-100 text-center rounded-lg p-4">
+          <p class="text-green-700 text-2xl font-bold">35.35%</p>
+          <p>Total Passed</p>
+          <p class="text-sm text-gray-500">Total: 292</p>
+        </div>
+        <div class="flex-1 min-w-[200px] bg-red-100 text-center rounded-lg p-4">
+          <p class="text-red-700 text-2xl font-bold">64.65%</p>
+          <p>Total Failed</p>
+          <p class="text-sm text-gray-500">Total: 534</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3rd Semester -->
+    <section class="animate-fadeIn">
+      <h2 class="text-lg font-bold mb-2">3rd Semester (2023-2024) — Total Students: 866</h2>
+      <div class="flex gap-4 flex-wrap">
+        <div class="flex-1 min-w-[200px] bg-green-100 text-center rounded-lg p-4">
+          <p class="text-green-700 text-2xl font-bold">45.73%</p>
+          <p>Total Passed</p>
+          <p class="text-sm text-gray-500">Total: 396</p>
+        </div>
+        <div class="flex-1 min-w-[200px] bg-red-100 text-center rounded-lg p-4">
+          <p class="text-red-700 text-2xl font-bold">54.27%</p>
+          <p>Total Failed</p>
+          <p class="text-sm text-gray-500">Total: 470</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5th Semester -->
+    <section class="animate-fadeIn">
+      <h2 class="text-lg font-bold mb-2">5th Semester (2022-2023) — Total Students: 761</h2>
+      <div class="flex gap-4 flex-wrap">
+        <div class="flex-1 min-w-[200px] bg-green-100 text-center rounded-lg p-4">
+          <p class="text-green-700 text-2xl font-bold">52.43%</p>
+          <p>Total Passed</p>
+          <p class="text-sm text-gray-500">Total: 399</p>
+        </div>
+        <div class="flex-1 min-w-[200px] bg-red-100 text-center rounded-lg p-4">
+          <p class="text-red-700 text-2xl font-bold">47.57%</p>
+          <p>Total Failed</p>
+          <p class="text-sm text-gray-500">Total: 362</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7th Semester -->
+    <section class="animate-fadeIn">
+      <h2 class="text-lg font-bold mb-2">7th Semester (2021-2022) — Total Students: 703</h2>
+      <div class="flex gap-4 flex-wrap">
+        <div class="flex-1 min-w-[200px] bg-green-100 text-center rounded-lg p-4">
+          <p class="text-green-700 text-2xl font-bold">75.25%</p>
+          <p>Total Passed</p>
+          <p class="text-sm text-gray-500">Total: 529</p>
+        </div>
+        <div class="flex-1 min-w-[200px] bg-red-100 text-center rounded-lg p-4">
+          <p class="text-red-700 text-2xl font-bold">24.75%</p>
+          <p>Total Failed</p>
+          <p class="text-sm text-gray-500">Total: 174</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 🔹 JS for Click Highlight -->
+  <script>
+    const buttons = document.querySelectorAll(".semester-btn");
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        buttons.forEach(b => b.classList.remove("text-green-600", "border-b-2", "border-green-600", "active"));
+        btn.classList.add("text-green-600", "border-b-2", "border-green-600", "active");
+      });
+    });
+  </script>
+
+</body>
+</html>
